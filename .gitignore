@@ -21,7 +21,6 @@ yarn-debug.log*
 # Firebase credentials
 serviceAccountKey.json
 firebase-adminsdk-*.json
-google-services.json
 GoogleService-Info.plist
 
 # Local configuration
